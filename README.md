@@ -46,3 +46,4 @@ cypress/
 
 ## Звіт (REPORT.md)
 Див. файл REPORT.md з шаблоном розділів.
+"�������� ��?� NovaPlanner" 
