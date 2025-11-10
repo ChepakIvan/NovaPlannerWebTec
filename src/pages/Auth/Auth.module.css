@@ -1,0 +1,6 @@
+.auth { display:grid; gap:16px; grid-template-columns:1fr; }
+@media (min-width:860px){ .auth{ grid-template-columns:1fr 1fr; } }
+.card { background:#fff; border:1px solid #e5e7eb; border-radius:16px; padding:16px; }
+.input { display:block; width:100%; margin:8px 0; padding:10px 12px; border:1px solid #d1d5db; border-radius:10px; }
+.btnPrimary { padding:10px 14px; border:0; border-radius:10px; background:#2563eb; color:#fff; cursor:pointer; width:100%; }
+.btnGhost { padding:10px 14px; border:1px solid #d1d5db; border-radius:10px; background:#fff; cursor:pointer; width:100%; }

@@ -1,26 +1,15 @@
-import { Link, Outlet, useLocation } from 'react-router-dom'
-import Logo from './shared/Logo.jsx'
+import Header from './components/Header/Header.jsx'
+import Footer from './components/Footer/Footer.jsx'
+import { Outlet } from 'react-router-dom'
 
 export default function App() {
-  const location = useLocation()
   return (
-    <div className="container">
-      <header className="navbar">
-        <Logo />
-        <nav>
-          <Link className={location.pathname==='/' ? 'active' : ''} to="/">Головна</Link>
-          <Link className={location.pathname.startsWith('/todos') ? 'active' : ''} to="/todos">Завдання</Link>
-          <Link className={location.pathname.startsWith('/about') ? 'active' : ''} to="/about">Про проєкт</Link>
-        </nav>
-      </header>
-      <main>
-        <section className="hero">
-          <h1>React + Cypress Starter</h1>
-          <p>Мінімальний шаблон з git-hooks, ESLint, Prettier, компонентними та e2e-тестами.</p>
-        </section>
+    <div>
+      <Header />
+      <main style={{ maxWidth: 1024, margin: '0 auto', padding: 24 }}>
         <Outlet />
       </main>
-      <footer className="footer">© 2025</footer>
+      <Footer />
     </div>
   )
 }
